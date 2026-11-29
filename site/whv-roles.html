@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHV-Friendly Teaching Roles in Melbourne - Teach Melbourne</title>
+<meta name="description" content="Browse 79 teaching roles in Melbourne open to Working Holiday Visa holders. Casual, relief, and fixed-term positions across 48 schools.">
+<link rel="canonical" href="https://teachmelbourne.ie/whv-roles.html">
+<meta property="og:title" content="WHV-Friendly Teaching Roles - Teach Melbourne">
+<meta property="og:description" content="79 teaching roles open to Working Holiday Visa holders in Melbourne. Updated weekly.">
+<meta property="og:url" content="https://teachmelbourne.ie/whv-roles.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* WHV Roles page styles */
+.hero-whv{padding:var(--sp) 0 48px;text-align:center}
+.hero-whv h1{margin-bottom:16px}
+.hero-whv .lead{max-width:640px;margin:0 auto 32px;color:var(--body);font-size:19px;line-height:1.6}
+
+.whv-stats{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:48px}
+.stat-pill{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--card);border:1.5px solid var(--line);border-radius:50px;font-family:var(--head);font-size:15px;font-weight:600;color:var(--ink)}
+.stat-pill .num{color:var(--blue);font-size:20px;font-weight:800}
+
+.whv-note{max-width:720px;margin:0 auto 48px;padding:20px 24px;background:var(--blue-tint);border-radius:14px;font-size:15px;line-height:1.6;color:var(--body)}
+.whv-note strong{color:var(--ink);font-weight:600}
+
+.search-bar{max-width:560px;margin:0 auto 40px;position:relative}
+.search-bar input{width:100%;padding:14px 20px 14px 48px;border:1.5px solid var(--line);border-radius:10px;font-family:var(--text);font-size:16px;color:var(--ink);background:var(--card);transition:border-color .2s,box-shadow .2s}
+.search-bar input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-tint)}
+.search-bar input::placeholder{color:#A6ADBB}
+.search-bar svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--muted)}
+
+.filter-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.filter-btn{padding:8px 18px;border:1.5px solid var(--line);border-radius:50px;font-family:var(--head);font-size:14px;font-weight:600;color:var(--body);background:var(--card);cursor:pointer;transition:all .2s}
+.filter-btn:hover{border-color:var(--blue);color:var(--blue)}
+.filter-btn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.roles-count{text-align:center;margin-bottom:24px;font-size:15px;color:var(--muted);font-family:var(--head);font-weight:600}
+
+.roles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:var(--sp)}
+@media(max-width:1000px){.roles-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.roles-grid{grid-template-columns:1fr}}
+
+.role-card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,box-shadow .2s}
+.role-card:hover{border-color:var(--blue);box-shadow:var(--shadow)}
+
+.role-header{flex:1}
+.role-header h3{font-family:var(--head);font-size:17px;font-weight:700;color:var(--ink);line-height:1.35;margin:0 0 10px}
+.role-badges{display:flex;gap:6px;flex-wrap:wrap}
+
+.badge{display:inline-flex;padding:4px 12px;border-radius:8px;font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.04em}
+.badge-blue{background:var(--blue-tint);color:var(--blue)}
+.badge-green{background:var(--green-tint);color:var(--green)}
+
+.role-school{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--body);line-height:1.4}
+.role-school svg{flex-shrink:0;color:var(--muted)}
+
+.btn-sm{padding:10px 20px;font-size:14px;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+
+.no-results{text-align:center;padding:48px 24px;color:var(--muted);font-size:17px;display:none}
+.no-results.show{display:block}
+
+.cta-band{background:var(--grad);padding:56px 0;text-align:center;color:#fff;position:relative;overflow:hidden}
+.cta-band h2{font-family:var(--head);font-size:clamp(24px,3.5vw,36px);font-weight:800;margin-bottom:12px;color:#fff}
+.cta-band p{font-size:18px;opacity:.9;margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto}
+.cta-band .btn-white{background:#fff;color:var(--blue);padding:14px 28px;border-radius:10px;font-family:var(--head);font-weight:600;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);transition:transform .2s}
+.cta-band .btn-white:hover{transform:translateY(-1px)}
+
+.updated-note{text-align:center;padding:24px 0 0;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="/" aria-label="Teach Melbourne home">
+        <img src="/img/logo.svg" alt="" width="189" height="55">
+      </a>
+      <div class="right">
+        <nav class="links" aria-label="Main">
+          <a href="for-teachers.html">For teachers</a>
+          <a href="for-schools.html">For schools</a>
+          <a href="guides/index.html">Guides</a>
+          <a href="about.html">About</a>
+          <a href="faqs.html">FAQs</a>
+        </nav>
+        <a class="btn btn-grad" href="/#register">Find me a school</a>
+        <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero-whv">
+  <div class="wrap">
+    <div class="pill">WHV-friendly roles</div>
+    <h1 class="inner">Teaching roles open to<br>Working Holiday Visa holders</h1>
+    <p class="lead">Every role below suits the 417 Working Holiday Visa - casual, relief, or fixed-term contracts under six months. No sponsorship needed.</p>
+    <div class="whv-stats">
+      <div class="stat-pill"><span class="num" id="roleCount">79</span> open roles</div>
+      <div class="stat-pill"><span class="num">48</span> schools</div>
+      <div class="stat-pill"><span class="num">100%</span> Melbourne metro</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="whv-note">
+      <strong>How these roles are selected:</strong> We scan SEEK and Victorian government listings daily and flag roles that fit the WHV conditions - casual or relief work, and fixed-term contracts of six months or less with a single employer (condition 8547). If a listing says "sponsorship offered," it goes to a different list. When in doubt, we mark it "check the ad."
+    </div>
+
+    <div class="search-bar">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" id="searchInput" placeholder="Search by role or school name...">
+    </div>
+
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All roles</button>
+      <button class="filter-btn" data-filter="casual">Casual / Relief</button>
+      <button class="filter-btn" data-filter="fixed">Fixed term</button>
+    </div>
+
+    <div class="roles-count"><span id="visibleCount">79</span> roles shown</div>
+
+    <div class="roles-grid" id="rolesGrid">
+      <div class="role-card" data-title="crt 2027 | secondary teachers" data-school="anzuk education">
+        <div class="role-header">
+          <h3>CRT 2027 | Secondary Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95958702" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="pe &amp; language teachers | brunswick | preston | fawkner | coburg" data-school="anzuk education">
+        <div class="role-header">
+          <h3>PE &amp; Language Teachers | Brunswick | Preston | Fawkner | Coburg</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95821839" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="graduate or experienced primary teachers wanted" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Graduate or Experienced Primary Teachers Wanted</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95636075" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="crt 2027 | primary &amp; secondary teachers" data-school="anzuk education">
+        <div class="role-header">
+          <h3>CRT 2027 | Primary &amp; Secondary Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95942113" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual primary teachers" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Casual Primary Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95789581" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary teachers - inner north west suburbs" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Primary Teachers - Inner North West Suburbs</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95598416" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary teacher" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Primary Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95904673" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="special needs teachers - autism - south east / bayside" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Special Needs Teachers - Autism - South East / Bayside</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95686113" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers (primary and secondary)" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Casual Relief Teachers (Primary and Secondary)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95932425" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="special education needs teacher" data-school="anzuk education">
+        <div class="role-header">
+          <h3>Special Education Needs Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95588264" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="pe &amp; health teachers | casual relief opportunities | melbourne east" data-school="anzuk education">
+        <div class="role-header">
+          <h3>PE &amp; Health Teachers | Casual Relief Opportunities | Melbourne East</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          anzuk Education
+        </div>
+        <a href="https://au.seek.com/job/95624551" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers" data-school="aquinas college">
+        <div class="role-header">
+          <h3>Casual Relief teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Aquinas College
+        </div>
+        <a href="https://www.macs.vic.edu.au/JobInfo?VacantID=150592" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher, english/english language fixed term (fte 1.0) term 1 2027" data-school="auburn high school">
+        <div class="role-header">
+          <h3>Classroom Teacher, English/English Language Fixed Term (FTE 1.0) Term 1 2027</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Auburn High School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553830&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="english classroom teacher (7-12) (fixed term)" data-school="brentwood secondary college">
+        <div class="role-header">
+          <h3>English Classroom Teacher (7-12) (Fixed Term)</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Brentwood Secondary College
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554694&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher" data-school="brunswick north primary school">
+        <div class="role-header">
+          <h3>Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Brunswick North Primary School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553636&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="junior school casual relief teaching (crt) - expression of interest" data-school="caulfield grammar school">
+        <div class="role-header">
+          <h3>Junior School Casual Relief Teaching (CRT) - Expression of Interest</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Caulfield Grammar School
+        </div>
+        <a href="https://au.seek.com/job/95845361" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="junior school casual relief teaching (crt) - expression of interest" data-school="caulfield grammar school">
+        <div class="role-header">
+          <h3>Junior School Casual Relief Teaching (CRT) - Expression of Interest</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Caulfield Grammar School
+        </div>
+        <a href="https://au.seek.com/job/95982045" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="year 7-10 english classroom teacher (term 1 only)" data-school="coburg high school">
+        <div class="role-header">
+          <h3>Year 7-10 English Classroom Teacher (Term 1 Only)</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Coburg High School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1555387&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="instrumental music woodwind - double reed teacher" data-school="east doncaster secondary colle">
+        <div class="role-header">
+          <h3>Instrumental Music Woodwind - Double reed Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          East Doncaster Secondary Colle
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553569&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="italian 7-10 classroom teacher" data-school="east doncaster secondary colle">
+        <div class="role-header">
+          <h3>Italian 7-10 Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          East Doncaster Secondary Colle
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553565&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="mathematics 7-12/ vm numeracy classroom teacher" data-school="east doncaster secondary colle">
+        <div class="role-header">
+          <h3>Mathematics 7-12/ VM Numeracy Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          East Doncaster Secondary Colle
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553561&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="humanities/english 7-10 classroom teacher" data-school="east doncaster secondary colle">
+        <div class="role-header">
+          <h3>Humanities/English 7-10 Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          East Doncaster Secondary Colle
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553609&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="english/drama 7-10 classroom teacher" data-school="east doncaster secondary colle">
+        <div class="role-header">
+          <h3>English/Drama 7-10 Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          East Doncaster Secondary Colle
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553611&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers- junior school" data-school="emmaus college">
+        <div class="role-header">
+          <h3>Casual Relief Teachers- Junior School</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Emmaus College
+        </div>
+        <a href="https://www.macs.vic.edu.au/JobInfo?VacantID=159084" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teacher - primary" data-school="expect a star">
+        <div class="role-header">
+          <h3>Casual Relief Teacher - Primary</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Expect A Star
+        </div>
+        <a href="https://au.seek.com/job/95677379" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="english teacher – general english &amp; eap program" data-school="gamma education &amp; training pty ltd">
+        <div class="role-header">
+          <h3>English Teacher – General English &amp; EAP Program</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Gamma Education &amp; Training Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/96012040" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="drum kit teacher" data-school="genazzano fcj college ltd">
+        <div class="role-header">
+          <h3>Drum Kit Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Genazzano FCJ College Ltd
+        </div>
+        <a href="https://au.seek.com/job/96012260" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="sessional bassoon teacher" data-school="genazzano fcj college ltd">
+        <div class="role-header">
+          <h3>Sessional Bassoon Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Genazzano FCJ College Ltd
+        </div>
+        <a href="https://au.seek.com/job/96011847" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="lote spanish teacher" data-school="glenroy west primary school">
+        <div class="role-header">
+          <h3>LOTE Spanish Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Glenroy West Primary School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553546&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="health and pe teacher - term one" data-school="hallam secondary college">
+        <div class="role-header">
+          <h3>Health and PE Teacher - Term one</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Hallam Secondary College
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554952&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="generalist primary teacher" data-school="hazel glen college">
+        <div class="role-header">
+          <h3>Generalist Primary Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Hazel Glen College
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553339&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="flute teacher" data-school="ivanhoe girls&#x27; grammar school">
+        <div class="role-header">
+          <h3>Flute Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Ivanhoe Girls&#x27; Grammar School
+        </div>
+        <a href="https://au.seek.com/job/96103494" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="learning specialist/ instructional coach (casual)" data-school="knowledge society">
+        <div class="role-header">
+          <h3>Learning Specialist/ Instructional Coach (Casual)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Knowledge Society
+        </div>
+        <a href="https://au.seek.com/job/96055559" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="japanese language teacher" data-school="koonung secondary college">
+        <div class="role-header">
+          <h3>Japanese language teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Koonung Secondary College
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1555370&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="teacher of piano" data-school="lauriston girls&#x27; school">
+        <div class="role-header">
+          <h3>Teacher of Piano</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Lauriston Girls&#x27; School
+        </div>
+        <a href="https://au.seek.com/job/96017897" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="2027 term 2 indonesian classroom teacher - fixed-term (term 2) - part-time (0.6) - lilydale high school" data-school="lilydale high school">
+        <div class="role-header">
+          <h3>2027 Term 2 Indonesian Classroom Teacher - Fixed-Term (Term 2) - Part-Time (0.6) - Lilydale High School</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Lilydale High School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1555067&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="instrumental music tutor, piano teacher and accompanist" data-school="luther college">
+        <div class="role-header">
+          <h3>Instrumental Music Tutor, Piano Teacher and Accompanist</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Luther College
+        </div>
+        <a href="https://au.seek.com/job/95973142" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music itinerant - voice" data-school="melbourne girls grammar school">
+        <div class="role-header">
+          <h3>Music Itinerant - Voice</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Melbourne Girls Grammar School
+        </div>
+        <a href="https://au.seek.com/job/96019236" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music tutor – double bass / bass guitar" data-school="melbourne grammar school">
+        <div class="role-header">
+          <h3>Music Tutor – Double Bass / Bass Guitar</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Melbourne Grammar School
+        </div>
+        <a href="https://au.seek.com/job/96006603" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music tutor – contemporary / jazz guitar" data-school="melbourne grammar school">
+        <div class="role-header">
+          <h3>Music Tutor – Contemporary / Jazz Guitar</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Melbourne Grammar School
+        </div>
+        <a href="https://au.seek.com/job/95967112" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music instructor - piano" data-school="methodist ladies&#x27; college">
+        <div class="role-header">
+          <h3>Music Instructor - Piano</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Methodist Ladies&#x27; College
+        </div>
+        <a href="https://au.seek.com/job/95540188" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music instructor - cello" data-school="methodist ladies&#x27; college">
+        <div class="role-header">
+          <h3>Music Instructor - Cello</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Methodist Ladies&#x27; College
+        </div>
+        <a href="https://au.seek.com/job/95540069" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music instructor - vocal" data-school="methodist ladies&#x27; college">
+        <div class="role-header">
+          <h3>Music Instructor - Vocal</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Methodist Ladies&#x27; College
+        </div>
+        <a href="https://au.seek.com/job/95539949" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary &amp; secondary teacher (western suburbs) roles 2027 - crt/contract/ongoing" data-school="nurture education australia">
+        <div class="role-header">
+          <h3>Primary &amp; Secondary Teacher (Western suburbs) roles 2027 - CRT/contract/ongoing</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Nurture Education Australia
+        </div>
+        <a href="https://au.seek.com/job/95564568" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="instrumental music instructor- cello" data-school="our lady of sion college">
+        <div class="role-header">
+          <h3>Instrumental Music Instructor- Cello</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Our Lady of Sion College
+        </div>
+        <a href="https://au.seek.com/job/96102081" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="media teacher" data-school="preston high school">
+        <div class="role-header">
+          <h3>Media Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Preston High School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554632&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary english and math teacher (competitive hourly rate)" data-school="qs school box hill">
+        <div class="role-header">
+          <h3>Primary English and Math Teacher (competitive hourly rate)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Qs School Box Hill
+        </div>
+        <a href="https://au.seek.com/job/95534663" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers" data-school="randstad - education">
+        <div class="role-header">
+          <h3>Casual Relief Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Randstad - Education
+        </div>
+        <a href="https://au.seek.com/job/95600200" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers" data-school="randstad - education">
+        <div class="role-header">
+          <h3>Casual Relief Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Randstad - Education
+        </div>
+        <a href="https://au.seek.com/job/95600257" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="literacy teachers &amp;/or speech pathologists (casual), for a term 1, 2027 start" data-school="reading bees">
+        <div class="role-header">
+          <h3>Literacy teachers &amp;/or Speech Pathologists (casual), for a Term 1, 2027 start</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Reading Bees
+        </div>
+        <a href="https://au.seek.com/job/95938732" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher - science,vm wrs, yr 11 biology" data-school="rosebud secondary college">
+        <div class="role-header">
+          <h3>Classroom Teacher - Science,VM WRS, Yr 11 Biology</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Rosebud Secondary College
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554851&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher" data-school="somers primary school">
+        <div class="role-header">
+          <h3>Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Somers Primary School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554066&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher" data-school="sorrento primary school">
+        <div class="role-header">
+          <h3>Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Sorrento Primary School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554379&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="italian &amp; humanities teacher - northern suburbs" data-school="spark relief teachers">
+        <div class="role-header">
+          <h3>Italian &amp; Humanities Teacher - Northern Suburbs</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Spark Relief Teachers
+        </div>
+        <a href="https://au.seek.com/job/95728776" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="full time japanese teacher - term 1, 2027 leave replacement" data-school="st bernard&#x27;s college">
+        <div class="role-header">
+          <h3>Full Time Japanese Teacher - Term 1, 2027 Leave replacement</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          St Bernard&#x27;s College
+        </div>
+        <a href="https://au.seek.com/job/95685105" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="music &amp; drama instructors" data-school="st margaret&#x27;s berwick grammar">
+        <div class="role-header">
+          <h3>Music &amp; Drama Instructors</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          St Margaret&#x27;s Berwick Grammar
+        </div>
+        <a href="https://au.seek.com/job/95712887" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="casual relief teachers" data-school="st padre pio catholic primary school">
+        <div class="role-header">
+          <h3>Casual Relief Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          St Padre Pio Catholic Primary School
+        </div>
+        <a href="https://www.macs.vic.edu.au/JobInfo?VacantID=154659" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="**2027 commencement - classroom teacher, mathematics - term 1, 2027" data-school="sunbury downs secondary colleg">
+        <div class="role-header">
+          <h3>**2027 Commencement - Classroom Teacher, Mathematics - Term 1, 2027</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Sunbury Downs Secondary Colleg
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1553660&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="performing arts and stem teacher - part time 6 months" data-school="templestowe valley primary sch">
+        <div class="role-header">
+          <h3>Performing Arts and STEM Teacher - Part Time 6 Months</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Templestowe Valley Primary Sch
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554333&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary &amp; secondary crts - melbourne &amp; regional vic - $460/day + bonuses" data-school="the teaching initiative pty ltd">
+        <div class="role-header">
+          <h3>Primary &amp; Secondary CRTs - Melbourne &amp; Regional VIC - $460/day + Bonuses</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          The Teaching Initiative PTY LTD
+        </div>
+        <a href="https://au.seek.com/job/96035744" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="contemporary voice teacher" data-school="tintern grammar">
+        <div class="role-header">
+          <h3>Contemporary Voice Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tintern Grammar
+        </div>
+        <a href="https://au.seek.com/job/95941567" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="oboe/double reed teacher" data-school="tintern grammar">
+        <div class="role-header">
+          <h3>Oboe/Double Reed Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tintern Grammar
+        </div>
+        <a href="https://au.seek.com/job/95941350" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="vce english language teacher" data-school="top scope college">
+        <div class="role-header">
+          <h3>VCE English Language Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Top Scope College
+        </div>
+        <a href="https://au.seek.com/job/96017062" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="graduate casual relief teachers (crt) - primary &amp; secondary" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Graduate Casual Relief Teachers (CRT) - Primary &amp; Secondary</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/96116765" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary casual relief teacher (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary Casual Relief Teacher (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95714128" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary and secondary casual relief teachers" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary and Secondary Casual Relief Teachers</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95965591" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary and secondary casual relief teachers (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary and Secondary Casual Relief Teachers (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95842051" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary casual relief teacher (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary Casual Relief Teacher (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95545343" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary and secondary casual relief teachers (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary and Secondary Casual Relief Teachers (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95992504" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="primary casual relief teachers (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Primary Casual Relief Teachers (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95544988" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="secondary casual relief teacher (crt)" data-school="tradewind australia pty ltd">
+        <div class="role-header">
+          <h3>Secondary Casual Relief Teacher (CRT)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Tradewind Australia Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95687692" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="instrumental music tutor - oboe" data-school="trinity grammar school">
+        <div class="role-header">
+          <h3>Instrumental Music Tutor - Oboe</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Trinity Grammar School
+        </div>
+        <a href="https://au.seek.com/job/95959650" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="instrumental music tutor - french horn" data-school="trinity grammar school">
+        <div class="role-header">
+          <h3>Instrumental Music Tutor - French Horn</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Trinity Grammar School
+        </div>
+        <a href="https://au.seek.com/job/95959416" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="master of social work (qualifying) academic teacher" data-school="universal higher education pty ltd">
+        <div class="role-header">
+          <h3>Master of Social Work (Qualifying) Academic Teacher</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Universal Higher Education Pty Ltd
+        </div>
+        <a href="https://au.seek.com/job/95935977" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher-special school" data-school="vermont south special school">
+        <div class="role-header">
+          <h3>Classroom Teacher-Special School</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Vermont South Special School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554672&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="classroom teacher" data-school="vermont south special school">
+        <div class="role-header">
+          <h3>Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Vermont South Special School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554671&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="individual needs teacher (support)" data-school="wesley college melbourne">
+        <div class="role-header">
+          <h3>Individual Needs Teacher (Support)</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Wesley College Melbourne
+        </div>
+        <a href="https://au.seek.com/job/96062388" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="visiting music teacher-lower brass specialist" data-school="wesley college melbourne">
+        <div class="role-header">
+          <h3>Visiting Music Teacher-Lower Brass Specialist</h3>
+          <div class="role-badges"><span class="badge badge-blue">Casual / Relief</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Wesley College Melbourne
+        </div>
+        <a href="https://au.seek.com/job/96055085" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+      <div class="role-card" data-title="vce outdoor &amp; environmental studies/hape classroom teacher" data-school="williamstown high school">
+        <div class="role-header">
+          <h3>VCE Outdoor &amp; Environmental Studies/HAPE Classroom Teacher</h3>
+          <div class="role-badges"><span class="badge badge-green">Fixed term</span></div>
+        </div>
+        <div class="role-school">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"/></svg>
+          Williamstown High School
+        </div>
+        <a href="https://edupay.eduweb.vic.gov.au/psc/EDUPPRD1_EA/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&amp;Action=U&amp;FOCUS=Applicant&amp;SiteId=1&amp;JobOpeningId=1554010&amp;PostingSeq=1" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View listing &rarr;</a>
+      </div>
+    </div>
+
+    <div class="no-results" id="noResults">
+      No roles match your search. Try a different keyword or clear the filter.
+    </div>
+
+    <p class="updated-note">Last updated: 29 November 2026. Roles are refreshed weekly.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Want us to match you to the right role?</h2>
+    <p>Register in two minutes and we will find schools that suit your qualifications and availability.</p>
+    <a class="btn-white" href="/#register">Find me a school &rarr;</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="/" aria-label="Teach Melbourne home" style="margin-bottom:16px;display:inline-flex">
+          <img src="/img/logo.svg" alt="" width="189" height="55">
+        </a>
+        <p class="small">Placing Irish teachers into Melbourne schools. We are not migration agents and don't give visa advice. For that, speak to a registered migration agent.</p>
+      </div>
+      <div>
+        <h4>Teachers</h4>
+        <ul><li><a href="for-teachers.html">How it works</a></li><li><a href="/#register">Register</a></li><li><a href="cv-builder.html">CV builder</a></li><li><a href="faqs.html">FAQs</a></li></ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul><li><a href="guides/vit-registration-from-ireland.html">Getting VIT registered from Ireland</a></li><li><a href="guides/when-melbourne-schools-hire.html">When Melbourne schools hire</a></li><li><a href="guides/teacher-pay-victoria.html">What teachers earn in Victoria</a></li><li><a href="guides/australian-cv.html">Your CV, the Australian way</a></li><li><a href="guides/index.html">All guides</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="contact.html">Contact us</a></li><li><a href="mailto:admin@teachmelbourne.ie">admin@teachmelbourne.ie</a></li><li><a href="https://www.instagram.com/teach_melb" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61566688807720" rel="noopener">Facebook</a></li></ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>&copy; 2026 Teach Melbourne. Melbourne, Australia.</span>
+      <span><a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms for schools</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var input=document.getElementById('searchInput');
+  var grid=document.getElementById('rolesGrid');
+  var cards=grid.querySelectorAll('.role-card');
+  var countEl=document.getElementById('visibleCount');
+  var noResults=document.getElementById('noResults');
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var currentFilter='all';
+
+  function filterCards(){
+    var query=input.value.toLowerCase().trim();
+    var visible=0;
+    cards.forEach(function(card){
+      var title=card.getAttribute('data-title');
+      var school=card.getAttribute('data-school');
+      var matchSearch=!query||title.indexOf(query)!==-1||school.indexOf(query)!==-1;
+      var badges=card.querySelector('.role-badges').textContent.trim().toLowerCase();
+      var matchFilter=currentFilter==='all'||(currentFilter==='casual'&&badges.indexOf('casual')!==-1)||(currentFilter==='fixed'&&badges.indexOf('fixed')!==-1);
+      if(matchSearch&&matchFilter){card.style.display='';visible++}else{card.style.display='none'}
+    });
+    countEl.textContent=visible;
+    noResults.className=visible===0?'no-results show':'no-results';
+  }
+
+  input.addEventListener('input',filterCards);
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      filterCards();
+    });
+  });
+
+  /* Burger menu */
+  var burger=document.querySelector('.burger');
+  if(burger){burger.addEventListener('click',function(){document.querySelector('.links').classList.toggle('open');burger.classList.toggle('open')})}
+});
+</script>
+
+</body>
+</html>

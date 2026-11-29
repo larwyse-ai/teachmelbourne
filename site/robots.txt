@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /_nav.html
+Disallow: /_footer.html
+Disallow: /_reg.html
+Disallow: /_script.html
+
+Sitemap: https://teachmelbourne.ie/sitemap.xml

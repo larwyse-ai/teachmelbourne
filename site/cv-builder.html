@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Australian teacher CV builder | Teach Melbourne</title>
+<meta name="description" content="Build a Melbourne-ready teaching CV in your browser: registration and referees up top, no photo, two pages. Nothing is uploaded, and it's free.">
+<link rel="canonical" href="https://teachmelbourne.ie/cv-builder.html">
+<meta property="og:title" content="Australian teacher CV builder | Teach Melbourne">
+<meta property="og:description" content="Build a Melbourne-ready teaching CV in your browser: registration and referees up top, no photo, two pages. Nothing is uploaded, and it's free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teachmelbourne.ie/cv-builder.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:start}
+.bform{background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:40px}
+.bform textarea{font:500 16px/1.5 var(--text);color:var(--ink);background:#fff;border:1.5px solid #D9DEE8;border-radius:10px;padding:14px 16px;width:100%;resize:vertical;min-height:88px;transition:border-color .15s,box-shadow .15s}
+.bform textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue-tint)}
+.bform textarea::placeholder{color:#A6ADBB;font-weight:400}
+.bform .hint{font:400 13px/1.5 var(--text);color:var(--muted)}
+.entry{border:1.5px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px;position:relative}
+.entry .rm{position:absolute;top:10px;right:10px;border:0;background:none;color:var(--muted);font:600 13px var(--text);cursor:pointer;padding:6px}
+.entry .rm:hover{color:#E06B44}
+.addrow{border:1.5px dashed #BFD8EA;background:var(--blue-tint);color:var(--blue);border-radius:10px;padding:13px;font:600 15px var(--text);cursor:pointer;width:100%}
+.cvside{position:sticky;top:96px;display:grid;gap:14px}
+.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools .pagesnote{font:600 13px var(--text);color:var(--green);background:var(--green-tint);border-radius:8px;padding:8px 12px}
+.tools .pagesnote.over{color:#B0471F;background:#F6E3DE}
+.tools .ghost{border:0;background:none;color:var(--muted);font:600 14px var(--text);cursor:pointer;text-decoration:underline;padding:8px}
+.cv{background:#fff;border-radius:6px;box-shadow:var(--shadow);padding:7.5% 8.5%;color:#26251F;font-family:var(--text);font-size:14px;line-height:1.5}
+.cv h2{font-family:var(--head);font-weight:800;font-size:26px;color:#1A1918;letter-spacing:-.01em;margin:0}
+.cv .topline{font-size:13.5px;font-weight:600;color:#1A1918;margin-top:6px}
+.cv .contact{font-size:13px;color:#4A4943;margin-top:4px}
+.cv .sec{font-family:var(--head);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#0D90DB;border-bottom:1.5px solid #E2E4EC;padding-bottom:5px;margin:20px 0 10px}
+.cv .refgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cv .ref b{display:block;font-size:13.5px;color:#1A1918}
+.cv .ref span{display:block;font-size:12.5px;color:#4A4943}
+.cv .role{margin-bottom:12px}
+.cv .role .r1{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.cv .role b{font-size:14px;color:#1A1918}
+.cv .role .dates{font-size:12.5px;color:#6B6A63;white-space:nowrap}
+.cv .role .where{font-size:12.5px;color:#4A4943;margin-top:1px}
+.cv ul{margin:6px 0 0;padding-left:18px;display:grid;gap:3px}
+.cv ul li{font-size:13px;color:#33322C}
+.cv .edu{display:flex;justify-content:space-between;gap:12px;margin-bottom:6px;font-size:13px}
+.cv .edu b{color:#1A1918;font-weight:600}
+.cv .edu span{color:#6B6A63;white-space:nowrap}
+.cv .profile{font-size:13px;color:#33322C;margin:0}
+.cv:empty::after{content:"Your CV appears here as you type."}
+.cv.blank{display:grid;place-items:center;min-height:360px;color:#A6ADBB;font-size:14px}
+.bform .progress,.bform .fstep,.bform label,.bform .row2>label{min-width:0}
+.bform input,.bform select,.bform textarea{min-width:0;max-width:100%}
+.bform .progress .steps{flex-wrap:wrap;gap:4px 12px}
+@media (max-width:1000px){ .builder{grid-template-columns:1fr} .cvside{position:static} }
+@media (max-width:640px){ .bform{padding:28px 20px} .cv{padding:24px 20px} .cv .refgrid{grid-template-columns:1fr} }
+@media print{
+  body{background:#fff}
+  header.nav,.intro,.bform,.tools,footer,.crumbbar{display:none !important}
+  .builder{display:block}
+  .section{padding:0}
+  .wrap{width:100%;margin:0}
+  .cvside{position:static}
+  .cv{box-shadow:none;border-radius:0;padding:0;font-size:10.5pt}
+  .cv h2{font-size:20pt}
+  .cv .sec{margin-top:14pt}
+  @page{size:A4;margin:18mm}
+}
+</style>
+<script src="/nav.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="index.html" aria-label="Teach Melbourne home">
+        <img src="/img/logo.svg" alt="" width="189" height="55">
+      </a>
+      <div class="right">
+        <nav class="links" aria-label="Main">
+          <a href="for-teachers.html">For teachers</a>
+          <a href="for-schools.html">For schools</a>
+          <a href="guides/index.html">Guides</a>
+          <a href="about.html">About</a>
+          <a href="faqs.html">FAQs</a>
+        </nav>
+        <a class="btn btn-grad" href="for-teachers.html#register">Find me a school</a>
+        <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="top">
+
+<section class="section intro" style="padding-top:40px;padding-bottom:40px">
+  <div class="wrap">
+    <p class="crumb crumbbar"><a href="guides/index.html">Guides</a> &rsaquo; CV builder</p>
+    <h1 style="font-size:clamp(34px,4.5vw,50px)">Build your CV <span class="green">the Australian way</span></h1>
+    <p style="font-size:18px;color:var(--ink);margin:18px 0 10px;max-width:62ch">Fill in your details and we'll shape them into the format Melbourne schools expect: registration and referees up top, no photo, no date of birth, two pages. When it looks right, save it as a PDF.</p>
+    <p style="font-size:14px;color:var(--muted);max-width:62ch">Everything happens in your browser. Nothing you type here is uploaded or stored by us, and it saves on your own device so you can come back to it. Want to know why the format matters? Read <a href="guides/australian-cv.html" style="color:var(--blue);text-decoration:underline">the CV guide</a>.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="builder">
+
+      <form class="reg bform" id="cvform" autocomplete="on">
+        <div class="progress">
+          <span class="bar"><i></i></span>
+          <span class="steps"><b>You</b><b>Registration</b><b>Experience</b><b>Education</b><b>Referees</b></span>
+        </div>
+
+        <fieldset class="fstep">
+          <legend>About you</legend>
+          <div class="row2">
+            <label>First name<input type="text" data-k="first" placeholder="Aoife"></label>
+            <label>Last name<input type="text" data-k="last" placeholder="Byrne"></label>
+          </div>
+          <div class="row2">
+            <label>Phone, international format<input type="tel" data-k="phone" placeholder="+353 87 123 4567"></label>
+            <label>Email<input type="email" data-k="email" placeholder="you@email.com"></label>
+          </div>
+          <label>Where you live now<input type="text" data-k="location" placeholder="Cork, Ireland"></label>
+          <label class="check"><input type="checkbox" data-k="wa" checked>I'm on WhatsApp at this number</label>
+          <label>A two sentence profile, if you want one<textarea data-k="profile" placeholder="Primary teacher with six years across Foundation to Year 2 equivalents, moving to Melbourne in January. Known for calm classrooms and getting reluctant readers going."></textarea></label>
+          <p class="hint">Skip anything you're not sure about. Empty fields simply don't appear on the CV.</p>
+          <div class="nav"><span></span><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep">
+          <legend>Registration and work rights</legend>
+          <label>VIT status
+            <select data-k="vit">
+              <option value="">Choose one</option>
+              <option>VIT registered</option>
+              <option>VIT provisionally registered</option>
+              <option>VIT application lodged</option>
+              <option>VIT pre-assessment completed</option>
+              <option>VIT registration planned before arrival</option>
+            </select>
+          </label>
+          <label>Detail, like your VIT number or the month you lodged<input type="text" data-k="vitdetail" placeholder="Registration no. 123456, or lodged March 2027"></label>
+          <label>Work rights, as a plain fact
+            <select data-k="rights">
+              <option value="">Choose one</option>
+              <option>Full Australian work rights</option>
+              <option>Working Holiday visa (subclass 417) granted</option>
+              <option>Working Holiday visa (subclass 417) eligible</option>
+              <option>Skilled visa application in progress</option>
+              <option>Partner visa, full work rights</option>
+            </select>
+          </label>
+          <label>Irish Teaching Council number, optional<input type="text" data-k="tc" placeholder="123456"></label>
+          <p class="hint">State facts only. If your situation doesn't fit these, pick the closest and we'll word it with you after you register.</p>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep">
+          <legend>Teaching experience</legend>
+          <p class="hint" style="margin-top:-4px">Most recent first. Translate as you go: Junior Infants becomes "Foundation (Junior Infants)", post-primary becomes secondary. Two or three bullet points per role, with numbers where you can.</p>
+          <div id="roles"></div>
+          <button type="button" class="addrow" id="addrole">+ Add another role</button>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep">
+          <legend>Education and extras</legend>
+          <div id="quals"></div>
+          <button type="button" class="addrow" id="addqual">+ Add another qualification</button>
+          <label style="margin-top:6px">Extras schools care about, one per line<textarea data-k="extras" placeholder="Coached the senior camogie team to a county final&#10;Ran the school musical, 2024 and 2025&#10;Led the 5th class residential trip"></textarea></label>
+          <p class="hint">Coaching, music, camps, clubs, anything you ran. Irish CVs undersell these; Melbourne schools love them.</p>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep">
+          <legend>Referees</legend>
+          <p class="hint" style="margin-top:-4px">Two people who've seen you teach, with mobile numbers. Australian schools ring referees rather than emailing, so warn them, and mention the time difference.</p>
+          <div class="entry">
+            <label>Name<input type="text" data-k="r1name" placeholder="Siobhan Murphy"></label>
+            <div class="row2">
+              <label>Role and school<input type="text" data-k="r1role" placeholder="Principal, Scoil Mhuire, Cork"></label>
+              <label>Mobile<input type="tel" data-k="r1phone" placeholder="+353 86 123 4567"></label>
+            </div>
+            <label>Email<input type="email" data-k="r1email" placeholder="principal@school.ie"></label>
+          </div>
+          <div class="entry">
+            <label>Name<input type="text" data-k="r2name" placeholder="Padraig Walsh"></label>
+            <div class="row2">
+              <label>Role and school<input type="text" data-k="r2role" placeholder="Deputy principal, Gaelscoil na nOg"></label>
+              <label>Mobile<input type="tel" data-k="r2phone" placeholder="+353 85 765 4321"></label>
+            </div>
+            <label>Email<input type="email" data-k="r2email" placeholder="deputy@school.ie"></label>
+          </div>
+          <button type="button" class="btn btn-grad big" id="printbtn2" style="width:100%">Download as PDF</button>
+          <p class="fine">In the print window that opens, choose "Save as PDF".</p>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><span></span></div>
+        </fieldset>
+      </form>
+
+      <div class="cvside">
+        <div class="tools">
+          <button type="button" class="btn btn-grad" id="printbtn" style="padding:12px 20px;font-size:15px">Download as PDF</button>
+          <button type="button" class="btn btn-outline" id="copybtn" style="padding:10px 18px;font-size:15px">Copy as text</button>
+          <span class="pagesnote" id="pages">About 1 A4 page</span>
+          <button type="button" class="ghost" id="resetbtn">Start again</button>
+        </div>
+        <div class="cv" id="cv" aria-live="polite" aria-label="CV preview"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="Teach Melbourne home" style="margin-bottom:16px;display:inline-flex">
+          <img src="/img/logo.svg" alt="" width="189" height="55">
+        </a>
+        <p class="small">Placing Irish teachers into Melbourne schools. We are not migration agents and don't give visa advice. For that, speak to a registered migration agent.</p>
+      </div>
+      <div>
+        <h4>Teachers</h4>
+        <ul><li><a href="for-teachers.html">How it works</a></li><li><a href="for-teachers.html#register">Register</a></li><li><a href="cv-builder.html">CV builder</a></li><li><a href="faqs.html">FAQs</a></li></ul>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul><li><a href="guides/vit-registration-from-ireland.html">Getting VIT registered from Ireland</a></li><li><a href="guides/when-melbourne-schools-hire.html">When Melbourne schools hire</a></li><li><a href="guides/teacher-pay-victoria.html">What teachers earn in Victoria</a></li><li><a href="guides/australian-cv.html">Your CV, the Australian way</a></li><li><a href="guides/index.html">All guides</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="contact.html">Contact us</a></li><li><a href="mailto:admin@teachmelbourne.ie">admin@teachmelbourne.ie</a></li><li><a href="https://www.instagram.com/teach_melb" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61566688807720" rel="noopener">Facebook</a></li></ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>&copy; 2026 Teach Melbourne. Melbourne, Australia.</span>
+      <span><a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms for schools</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var form=document.getElementById('cvform'), cv=document.getElementById('cv');
+  var steps=[].slice.call(form.querySelectorAll('.fstep')), cur=0;
+  var bar=form.querySelector('.progress .bar i'), labels=[].slice.call(form.querySelectorAll('.progress .steps b'));
+  var KEY='tmcv1';
+
+  function show(n){
+    steps.forEach(function(f,i){f.classList.toggle('on',i===n)});
+    labels.forEach(function(l,i){l.classList.toggle('on',i===n);l.classList.toggle('done',i<n)});
+    bar.style.width=((n+1)/steps.length*100)+'%'; cur=n;
+  }
+  form.addEventListener('click',function(e){
+    if(e.target.closest('.next')) show(Math.min(cur+1,steps.length-1));
+    if(e.target.closest('.back')) show(Math.max(cur-1,0));
+  });
+  form.addEventListener('submit',function(e){e.preventDefault()});
+
+  function roleEntry(v){
+    v=v||{};
+    var d=document.createElement('div'); d.className='entry'; d.setAttribute('data-role','');
+    d.innerHTML='<button type="button" class="rm">Remove</button>'+
+      '<div class="row2"><label>Role<input type="text" data-f="title" placeholder="Classroom teacher, 3rd class (Year 3 equivalent)"></label>'+
+      '<label>Dates<input type="text" data-f="dates" placeholder="Sep 2021 to now"></label></div>'+
+      '<label>School and place<input type="text" data-f="school" placeholder="St Brigid\'s NS, Galway, Ireland"></label>'+
+      '<label>Two or three bullet points, one per line<textarea data-f="bullets" placeholder="Taught 28 students across the full ability range, including five with additional needs&#10;Led literacy planning for the junior end of the school&#10;Ran the school garden and the active schools program"></textarea></label>';
+    d.querySelector('.rm').addEventListener('click',function(){d.remove();render();save()});
+    ['title','dates','school','bullets'].forEach(function(f){ d.querySelector('[data-f='+f+']').value=v[f]||''; });
+    document.getElementById('roles').appendChild(d);
+    return d;
+  }
+  function qualEntry(v){
+    v=v||{};
+    var d=document.createElement('div'); d.className='entry'; d.setAttribute('data-qual','');
+    d.innerHTML='<button type="button" class="rm">Remove</button>'+
+      '<div class="row2"><label>Qualification<input type="text" data-f="q" placeholder="Bachelor of Education"></label>'+
+      '<label>Year<input type="text" data-f="y" placeholder="2018"></label></div>'+
+      '<label>Institution<input type="text" data-f="i" placeholder="Mary Immaculate College, Limerick"></label>';
+    d.querySelector('.rm').addEventListener('click',function(){d.remove();render();save()});
+    ['q','y','i'].forEach(function(f){ d.querySelector('[data-f='+f+']').value=v[f]||''; });
+    document.getElementById('quals').appendChild(d);
+    return d;
+  }
+  document.getElementById('addrole').addEventListener('click',function(){roleEntry().querySelector('input').focus()});
+  document.getElementById('addqual').addEventListener('click',function(){qualEntry().querySelector('input').focus()});
+
+  function val(k){ var el=form.querySelector('[data-k='+k+']'); if(!el)return ''; if(el.type==='checkbox')return el.checked; return el.value.trim(); }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+  function collect(){
+    var d={};
+    [].slice.call(form.querySelectorAll('[data-k]')).forEach(function(el){ d[el.getAttribute('data-k')]=el.type==='checkbox'?el.checked:el.value; });
+    d.roles=[].slice.call(document.querySelectorAll('[data-role]')).map(function(r){
+      var o={}; ['title','dates','school','bullets'].forEach(function(f){o[f]=r.querySelector('[data-f='+f+']').value}); return o;
+    });
+    d.quals=[].slice.call(document.querySelectorAll('[data-qual]')).map(function(r){
+      var o={}; ['q','y','i'].forEach(function(f){o[f]=r.querySelector('[data-f='+f+']').value}); return o;
+    });
+    return d;
+  }
+  function save(){ try{localStorage.setItem(KEY,JSON.stringify(collect()))}catch(e){} }
+  function restore(){
+    var d=null; try{d=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+    if(d){
+      [].slice.call(form.querySelectorAll('[data-k]')).forEach(function(el){
+        var k=el.getAttribute('data-k'); if(!(k in d))return;
+        if(el.type==='checkbox')el.checked=!!d[k]; else el.value=d[k]||'';
+      });
+      (d.roles&&d.roles.length?d.roles:[null]).forEach(roleEntry);
+      (d.quals&&d.quals.length?d.quals:[null]).forEach(qualEntry);
+    } else { roleEntry(); qualEntry(); }
+  }
+
+  function render(){
+    var h='', name=(val('first')+' '+val('last')).trim();
+    var top=[val('vit'),val('vitdetail'),val('rights')].filter(Boolean).join(' · ');
+    var contact=[ val('phone')?esc(val('phone'))+(val('wa')?' (WhatsApp)':''):'' , esc(val('email')), esc(val('location')) ].filter(Boolean).join(' · ');
+    if(name) h+='<h2>'+esc(name)+'</h2>';
+    if(top) h+='<p class="topline">'+esc(top)+(val('tc')?' · Irish Teaching Council no. '+esc(val('tc')):'')+'</p>';
+    else if(val('tc')) h+='<p class="topline">Irish Teaching Council no. '+esc(val('tc'))+'</p>';
+    if(contact) h+='<p class="contact">'+contact+'</p>';
+    if(val('profile')) h+='<p class="sec">Profile</p><p class="profile">'+esc(val('profile'))+'</p>';
+    var refs='';
+    [['r1name','r1role','r1phone','r1email'],['r2name','r2role','r2phone','r2email']].forEach(function(r){
+      if(val(r[0])||val(r[1])||val(r[2])){
+        refs+='<div class="ref"><b>'+esc(val(r[0]))+'</b>'+(val(r[1])?'<span>'+esc(val(r[1]))+'</span>':'')+(val(r[2])?'<span>'+esc(val(r[2]))+'</span>':'')+(val(r[3])?'<span>'+esc(val(r[3]))+'</span>':'')+'</div>';
+      }
+    });
+    if(refs) h+='<p class="sec">Referees</p><div class="refgrid">'+refs+'</div>';
+    var roles=collect().roles.filter(function(r){return (r.title+r.school+r.bullets).trim()});
+    if(roles.length){
+      h+='<p class="sec">Teaching experience</p>';
+      roles.forEach(function(r){
+        h+='<div class="role"><div class="r1"><b>'+esc(r.title)+'</b>'+(r.dates?'<span class="dates">'+esc(r.dates)+'</span>':'')+'</div>';
+        if(r.school) h+='<div class="where">'+esc(r.school)+'</div>';
+        var bl=r.bullets.split('\n').map(function(s){return s.trim()}).filter(Boolean);
+        if(bl.length) h+='<ul>'+bl.map(function(b){return '<li>'+esc(b)+'</li>'}).join('')+'</ul>';
+        h+='</div>';
+      });
+    }
+    var quals=collect().quals.filter(function(q){return (q.q+q.i).trim()});
+    if(quals.length){
+      h+='<p class="sec">Education</p>';
+      quals.forEach(function(q){ h+='<div class="edu"><b>'+esc(q.q)+(q.i?', '+esc(q.i):'')+'</b>'+(q.y?'<span>'+esc(q.y)+'</span>':'')+'</div>'; });
+    }
+    var ex=val('extras').split('\n').map(function(s){return s.trim()}).filter(Boolean);
+    if(ex.length) h+='<p class="sec">Beyond the classroom</p><ul>'+ex.map(function(b){return '<li>'+esc(b)+'</li>'}).join('')+'</ul>';
+    cv.innerHTML=h;
+    cv.classList.toggle('blank',!h);
+    if(!h) cv.textContent='Your CV appears here as you type.';
+    pagesNote();
+  }
+
+  function pagesNote(){
+    var cs=getComputedStyle(cv);
+    var w=cv.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+    var hgt=cv.scrollHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);
+    if(w<=0) return;
+    var pages=Math.max(1,Math.ceil(hgt/(w*1.5)));
+    var el=document.getElementById('pages');
+    el.textContent='About '+pages+' A4 page'+(pages>1?'s':'');
+    el.classList.toggle('over',pages>2);
+    if(pages>2) el.textContent+=' – trim it to two';
+  }
+
+  var t;
+  form.addEventListener('input',function(){ clearTimeout(t); t=setTimeout(function(){render();save()},150); });
+  form.addEventListener('change',function(){render();save()});
+  window.addEventListener('resize',pagesNote);
+
+  function doPrint(){ document.title=((val('first')+' '+val('last')).trim()||'CV')+' CV'; window.print(); }
+  document.getElementById('printbtn').addEventListener('click',doPrint);
+  document.getElementById('printbtn2').addEventListener('click',doPrint);
+
+  document.getElementById('copybtn').addEventListener('click',function(){
+    var txt=cv.innerText;
+    if(navigator.clipboard&&txt){ navigator.clipboard.writeText(txt).then(function(){
+      var b=document.getElementById('copybtn'); b.textContent='Copied'; setTimeout(function(){b.textContent='Copy as text'},1600);
+    }); }
+  });
+  document.getElementById('resetbtn').addEventListener('click',function(){
+    if(!confirm('Clear everything and start again?'))return;
+    try{localStorage.removeItem(KEY)}catch(e){}
+    location.reload();
+  });
+
+  restore(); show(0); render();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(pagesNote);
+})();
+</script>
+</body>
+</html>

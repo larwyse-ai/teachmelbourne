@@ -1,0 +1,82 @@
+<section class="register" id="register">
+  <div class="wrap">
+    <div class="box">
+      <p class="eyebrow">For teachers</p>
+      <h2>Let's get you a classroom</h2>
+      <p>Two minutes, then we start working. You'll have an email from us today with what happens next and a link to book your call.</p>
+      <form class="reg" id="regform" novalidate>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="ts" value="">
+        <div class="progress" aria-hidden="true"><span class="bar"><i style="width:33%"></i></span><span class="steps"><b class="on">About you</b><b>Your teaching</b><b>Last bit</b></span></div>
+
+        <fieldset class="fstep on" data-step="1">
+          <legend>First, who are you?</legend>
+          <div class="row2">
+            <label>Full name<input type="text" name="name" required autocomplete="name" placeholder="Aoife Murphy"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.ie"></label>
+          </div>
+          <div class="row2">
+            <label>Mobile number<input type="tel" name="mobile" autocomplete="tel" placeholder="+353 87 123 4567"></label>
+            <label>Preferred contact
+              <select name="contact" required>
+                <option value="">Choose one</option>
+                <option>WhatsApp</option>
+                <option>Email</option>
+              </select></label>
+          </div>
+          <label>Where you live now<input type="text" name="location" placeholder="Cork, Ireland"></label>
+          <div class="nav"><span></span><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep" data-step="2">
+          <legend>Now, your teaching</legend>
+          <div class="row2">
+            <label>Level
+              <select name="level" required>
+                <option value="">Choose one</option>
+                <option>Primary</option><option>Secondary</option><option>Both</option>
+              </select></label>
+            <label>Years teaching<input type="number" name="years" min="0" max="50" placeholder="3"></label>
+          </div>
+          <label>Subjects or year levels<input type="text" name="subjects" placeholder="Junior infants to 2nd class, or Maths and Science"></label>
+          <div class="row2">
+            <label>Victorian teacher registration (VIT)
+              <select name="registration" required>
+                <option value="">Choose one</option>
+                <option>Registered in that state</option>
+                <option>Applied and waiting</option>
+                <option>Not started yet</option>
+                <option>Not sure what this is</option>
+              </select></label>
+            <label>Earliest start
+            <select name="start">
+              <option>January 2027</option><option>Mid 2027 (Term 3)</option><option>January 2028</option><option>Flexible</option>
+            </select></label>
+          </div>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><button type="button" class="btn btn-grad next">Next <span class="arrow">&#8250;</span></button></div>
+        </fieldset>
+
+        <fieldset class="fstep" data-step="3">
+          <legend>Last bit, then we start</legend>
+          <label>Citizenship or visa status
+            <select name="visa" required>
+              <option value="">Choose one</option>
+              <option>Irish passport, no Australian work rights yet</option>
+              <option>Working Holiday Visa eligible (under 35)</option>
+              <option>Already have Australian work rights</option>
+              <option>Dual Irish and Australian citizen</option>
+              <option>Would need sponsorship</option>
+              <option>Not sure</option>
+            </select></label>
+          <label class="file">Your CV (PDF or Word, under 4MB)
+            <span class="filebox"><input type="file" name="cv" accept=".pdf,.doc,.docx"><span class="filehint">Drop it here or click to choose</span></span>
+          </label>
+          <p class="fine" style="text-align:left;margin-top:-8px">No CV handy? Register without it. We'll send you our free <a href="cv-builder.html" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:underline">CV builder</a> and you can add it after.</p>
+          <label class="check"><input type="checkbox" name="consent" required><span>I'm happy for Teach Melbourne to hold my details and share them with schools on my behalf. <a href="privacy.html">Privacy</a></span></label>
+          <div class="nav"><button type="button" class="btn btn-outline back">Back</button><button class="btn btn-grad" type="submit">Find me a school <span class="arrow">&#8250;</span></button></div>
+          <p class="fine">We reply today. No cost to you, ever.</p>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>

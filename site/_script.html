@@ -1,0 +1,36 @@
+<script>
+(function(){
+  var form=document.getElementById('regform'), steps=[].slice.call(form.querySelectorAll('.fstep')), cur=0;
+  form.querySelector('[name=ts]').value=Date.now();
+  var bar=form.querySelector('.progress .bar i'), labels=[].slice.call(form.querySelectorAll('.progress .steps b'));
+  function show(n){
+    steps.forEach(function(f,i){f.classList.toggle('on',i===n)});
+    labels.forEach(function(l,i){l.classList.toggle('on',i===n);l.classList.toggle('done',i<n)});
+    bar.style.width=((n+1)/steps.length*100)+'%'; cur=n;
+    var first=steps[n].querySelector('input,select'); if(first&&window.innerWidth>640) first.focus({preventScroll:true});
+  }
+  function valid(f){var ok=true;[].slice.call(f.querySelectorAll('input,select')).forEach(function(el){if(!el.checkValidity()){if(ok)el.reportValidity();ok=false;}});return ok;}
+  form.addEventListener('click',function(e){
+    if(e.target.closest('.next')){ if(valid(steps[cur])) show(cur+1); }
+    if(e.target.closest('.back')){ show(cur-1); }
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); if(!valid(steps[cur])) return;
+    var btn=form.querySelector('button[type=submit]'); btn.disabled=true; btn.style.opacity='.6';
+    fetch('/api/register',{method:'POST',body:new FormData(form)})
+      .then(function(r){return r.json().catch(function(){return {}})})
+      .then(function(d){
+        if(d&&d.ok){ form.innerHTML='<div style="text-align:center;padding:40px 10px"><h3 style="font-size:26px;margin-bottom:10px">On it.</h3><p>Check your inbox. We\'ve sent you what happens next and a link to book your call, and we\'re already looking.</p></div>'; }
+        else{ btn.disabled=false; btn.style.opacity='1'; alert((d&&d.error)||'That didn\'t send. Try again, or email admin@teachmelbourne.ie.'); }
+      })
+      .catch(function(){ btn.disabled=false; btn.style.opacity='1'; alert('That didn\'t send. Try again, or email admin@teachmelbourne.ie.'); });
+  });
+  var fi=form.querySelector('.file input[type=file]');
+  fi.addEventListener('change',function(){
+    var h=this.parentNode.querySelector('.filehint');
+    if(this.files[0]&&this.files[0].size>4*1024*1024){ this.value=''; h.textContent='That file is over 4MB. Save a smaller copy and try again.'; return; }
+    if(this.files[0])h.textContent=this.files[0].name;
+  });
+  show(0);
+})();
+</script>

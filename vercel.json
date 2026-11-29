@@ -1,0 +1,17 @@
+{
+  "outputDirectory": "site",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "teachmelbourne.vercel.app" }],
+      "destination": "https://teachmelbourne.ie/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "teachmelbourne.vercel.app" }],
+      "destination": "https://teachmelbourne.ie/:path*",
+      "permanent": true
+    }
+  ]
+}
